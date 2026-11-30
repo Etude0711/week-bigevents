@@ -1,16 +1,16 @@
 window.__WEEKLY_BRIEF_DATA__ = {
   "title": "全球体育与健身行业周报",
-  "weekLabel": "2026 第47周",
+  "weekLabel": "2026 第48周",
   "weekRange": {
-    "start": "2026-11-16",
-    "end": "2026-11-22"
+    "start": "2026-11-23",
+    "end": "2026-11-29"
   },
-  "generatedAt": "2026-11-23T08:50:20.609Z",
+  "generatedAt": "2026-11-30T09:41:43.033Z",
   "disclaimer": "当前页面已接入自动周更流程。资讯由 GitHub Actions 按 sourceFeeds 配置自动抓取 Google News RSS 生成，中文标题与摘要为程序化整理结果；正式对外使用前建议运营团队做一次人工复核。",
   "briefHighlights": [
     "聚合近 7 日体育产业、体育赛事、健身市场、品牌动态共 16 条资讯。",
-    "当前自动样例覆盖 14 家来源、4 个地区、3 种语言。",
-    "高优先级条目 9 条，重点信号包括 商用健身、场馆升级、票务。",
+    "当前自动样例覆盖 16 家来源、5 个地区、3 种语言。",
+    "高优先级条目 7 条，重点信号包括 女性体育、产业观察、票务。",
     "当前页面已适配 GitHub Actions 周更流程，前端继续复用同一份 news.json / news.js 数据结构。"
   ],
   "automationSteps": [
@@ -96,159 +96,117 @@ window.__WEEKLY_BRIEF_DATA__ = {
       "category": "sports-industry",
       "region": "global",
       "language": "en",
-      "source": "American Gaming Association",
+      "source": "Sports Travel Magazine",
+      "sourceKind": "media",
+      "titleOriginal": "Sports Industry Mourns Anita DeFrantz, Olympic Trailblazer and Former IOC VP",
+      "titleZh": "Sports Travel Magazine：宏观产业规模 / 技术应用与商业化",
+      "summaryZh": "Sports Travel Magazine 报道，适合跟踪产业规模、资本和技术投入变化；当前信号更偏向宏观产业规模、技术应用与商业化，可优先关注 奥运会、文旅联动、产业观察。",
+      "publishedAt": "2026-11-27T16:46:19.000Z",
+      "tags": [
+        "奥运会",
+        "文旅联动",
+        "产业观察"
+      ],
+      "priority": 2,
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc1VzNGNvS2Npa3dNa2psbkwtaS1uR3Q5aEs0aURfQXgyU1JQRFNCQkQtSTZob2R2WVNYTVV0VzZRbWxxOGxqUWFmM2RIZGNIU2hWMkdNX3VOMWowbGp1TE92bHA1TEdlWnRZTlJ2S1AxTXlXeWQwRlNFN0o5UDJ4M3ltX3NhZ0pWTzc1aFRZOVZQUU9MSHFHeHRocVB4MEFlanRMOGlhLXFFVENGdmJ4N3BQQQ?oc=5",
+      "searchQuery": "Sports Industry Mourns Anita DeFrantz, Olympic Trailblazer and Former IOC VP Sports Travel Magazine",
+      "id": "wk48-industry-001"
+    },
+    {
+      "category": "sports-industry",
+      "region": "china",
+      "language": "zh",
+      "source": "北京市人民政府门户网站",
       "sourceKind": "institution",
-      "titleOriginal": "Commercial Gaming Revenue Tracker",
-      "titleZh": "American Gaming Association：宏观产业规模 / 技术应用与商业化",
-      "summaryZh": "American Gaming Association 报道，适合跟踪产业规模、资本和技术投入变化；当前信号更偏向宏观产业规模、技术应用与商业化，可优先关注 营收、商用健身、场馆升级。",
-      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "titleOriginal": "关于对《“十五五”时期东城区体育事业和体育产业发展规划（征求意见稿）》公开征集意见的反馈_区级反馈信息_首都之窗",
+      "titleZh": "关于对《“十五五”时期东城区体育事业和体育产业发展规划（征求意见稿）》公开征集意见的反馈_区级反馈信息_首都之窗",
+      "summaryZh": "北京市人民政府门户网站 报道，适合跟踪产业规模、资本和技术投入变化；当前信号更偏向区域产业政策、场馆升级与文体融合，可优先关注 场馆升级、产业观察、商业化。",
+      "publishedAt": "2026-11-27T07:50:00.000Z",
       "tags": [
-        "营收",
-        "商用健身",
-        "场馆升级"
+        "场馆升级",
+        "产业观察",
+        "商业化"
       ],
-      "priority": 1,
-      "featured": true,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZTczYUxvYWlJOGxlcnZuekQ4anlZWFlBdjF5VTVHWmVObHFZU3hRcTdqU2s0U2ExVlRHTVYzLXdMOWttZ25ZZlpVMmZadFFZWTJUTjdJQUMxNTZJc0ZDSmdRcXBZUDI4Y3FHbldRU054OXJSZHpyTEs4X0N5QXF4cA?oc=5",
-      "searchQuery": "Commercial Gaming Revenue Tracker American Gaming Association",
-      "id": "wk47-industry-001"
+      "priority": 2,
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnR6Y2lja1pQNHRSUi1FMUN0WTkzQTcxMjFYWDFER29IWWxTRElmQUFhdWlsZmx4bVdoenc0Sk1SOWNnSmNWT2ZKekhhYVR0RW9Kc2RXMzBQcHBtVlFnd3BmOVBKZXJOaUZ5NnEyRW92RldLM2NRWWQ2bHNZV0tIYUtONmc?oc=5",
+      "searchQuery": "关于对《“十五五”时期东城区体育事业和体育产业发展规划（征求意见稿）》公开征集意见的反馈_区级反馈信息_首都之窗 北京市人民政府门户网站",
+      "id": "wk48-industry-002"
     },
     {
       "category": "sports-industry",
       "region": "china",
       "language": "zh",
-      "source": "中国科技网",
+      "source": "人民日报",
       "sourceKind": "media",
-      "titleOriginal": "北京丰台推出9处体育留白空间 公开招募体育产业城市合伙人",
-      "titleZh": "北京丰台推出9处体育留白空间 公开招募体育产业城市合伙人",
-      "summaryZh": "中国科技网 报道，适合跟踪产业规模、资本和技术投入变化；当前信号更偏向区域产业政策、场馆升级与文体融合，可优先关注 体育科技、场馆升级、产业观察。",
-      "publishedAt": "2026-11-21T08:22:34.000Z",
+      "titleOriginal": "把体育“一阵火”变消费“长久热”（人民时评）",
+      "titleZh": "把体育“一阵火”变消费“长久热”（人民时评）",
+      "summaryZh": "人民日报 报道，适合跟踪产业规模、资本和技术投入变化；当前信号更偏向区域产业政策、场馆升级与文体融合，可优先关注 消费、场馆升级、产业观察。",
+      "publishedAt": "2026-11-27T00:59:53.000Z",
       "tags": [
-        "体育科技",
+        "消费",
         "场馆升级",
         "产业观察"
       ],
       "priority": 2,
       "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GcUZCUEMtRmMzMzNmd0VsTFV6VjdPNzg3djVqUTUtdkZ5dHBYNUdVcktCSnU5bThnRHdOWUFWd3hkZWF6WnJNaHpMc2x0MExvRi1TWFlDVmlJNUtta1JYSzB4RV8xXzNsNmdpZENPUkI?oc=5",
-      "searchQuery": "北京丰台推出9处体育留白空间 公开招募体育产业城市合伙人 中国科技网",
-      "id": "wk47-industry-002"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oS2k0ekdxaV84Ty0wNmc0dXRlQWx5Tm1INUJpT1NON1JGSl9lcS1yN19QS0g5dlVhN3I1N2JQSDJYRmRHUDZuVFNEd1doLVhpdlE2Y3ZQMU9kREJOVU5xbTB5a21QWndhWjZxdmM0LTd1REZpeE02WGEwNElVUlE?oc=5",
+      "searchQuery": "把体育“一阵火”变消费“长久热”（人民时评） 人民日报",
+      "id": "wk48-industry-003"
     },
     {
       "category": "sports-industry",
       "region": "china",
       "language": "zh",
-      "source": "华奥星空",
+      "source": "h.xinhuaxmt.com",
       "sourceKind": "media",
-      "titleOriginal": "筑牢数据底座 激活体育产业新动能——国内首个体育赛事垂直大模型发布",
-      "titleZh": "筑牢数据底座 激活体育产业新动能——国内首个体育赛事垂直大模型发布",
-      "summaryZh": "华奥星空 报道，适合跟踪产业规模、资本和技术投入变化；当前信号更偏向区域产业政策、场馆升级与文体融合，可优先关注 新品发布、场馆升级、产业观察。",
-      "publishedAt": "2026-11-19T08:18:00.000Z",
+      "titleOriginal": "中国经济面面观｜赛事经济下一程",
+      "titleZh": "中国经济面面观｜赛事经济下一程",
+      "summaryZh": "h.xinhuaxmt.com 报道，适合跟踪产业规模、资本和技术投入变化；当前信号更偏向区域产业政策、场馆升级与文体融合，可优先关注 场馆升级、产业观察、商业化。",
+      "publishedAt": "2026-11-29T02:38:54.000Z",
       "tags": [
-        "新品发布",
         "场馆升级",
-        "产业观察"
+        "产业观察",
+        "商业化"
       ],
-      "priority": 2,
+      "priority": 3,
       "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2aFVsRlZZRm1vVHFMU2hCV1hRb3Z6QzdNUGRLQ0RfbEVYY1MzZW9MSDNqMEVZU1pGc0IzcHFtV1Q5cEJVTllBeVNzamozSHVTNTV0dXFaYUxVaWJxV09fWDlSZloxZw?oc=5",
-      "searchQuery": "筑牢数据底座 激活体育产业新动能——国内首个体育赛事垂直大模型发布 华奥星空",
-      "id": "wk47-industry-003"
-    },
-    {
-      "category": "sports-industry",
-      "region": "china",
-      "language": "zh",
-      "source": "中国新闻网",
-      "sourceKind": "media",
-      "titleOriginal": "云南“十五五”加码高原特色体育产业 经营主体瞄准3万户",
-      "titleZh": "云南“十五五”加码高原特色体育产业 经营主体瞄准3万户",
-      "summaryZh": "中国新闻网 报道，适合跟踪产业规模、资本和技术投入变化；当前信号更偏向区域产业政策、场馆升级与文体融合，可优先关注 扩张、场馆升级、产业观察。",
-      "publishedAt": "2026-11-16T12:20:06.000Z",
-      "tags": [
-        "扩张",
-        "场馆升级",
-        "产业观察"
-      ],
-      "priority": 2,
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jR2lndWZmeExiaE44OUN0M3BCbHoyc2lxOXVYYjBwOC1EOXNlV1RVUFdrd0VPMXFHQnFmMXk4Q0ZyTWhvYVY3c0tIa2xtR2Jhay1ydHo3RkdLTThQVmxTVkhYZmlSOHJUVTh3?oc=5",
-      "searchQuery": "云南“十五五”加码高原特色体育产业 经营主体瞄准3万户 中国新闻网",
-      "id": "wk47-industry-004"
-    },
-    {
-      "category": "sports-events",
-      "region": "global",
-      "language": "en",
-      "source": "AP News",
-      "sourceKind": "media",
-      "titleOriginal": "2026 World Cup schedule and results",
-      "titleZh": "AP News：票务 / 公平性 / 主办城市与赛事商业化",
-      "summaryZh": "AP News 报道，适合跟踪赛事运营、票务机制与城市联动节点；当前信号更偏向票务、公平性、主办城市与赛事商业化，可优先关注 世界杯、票务、赛程。",
-      "publishedAt": "2026-11-22T21:40:55.000Z",
-      "tags": [
-        "世界杯",
-        "票务",
-        "赛程"
-      ],
-      "priority": 1,
-      "featured": true,
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hc09qa01yTFV1WkxHVWVNSVpCNTZkbkFOMkc5dTZSOE9vclo5YVpVZlgyR0lMeVpScWFXOWpPYkZjS0U2NVZkNXUzaURLQnpGRDNtZXY5WHZ4Zw?oc=5",
-      "searchQuery": "2026 World Cup schedule and results AP News",
-      "id": "wk47-events-001"
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1R0anMyc2V5M1NUUk9weGdNb0NjaVlaYXJXTXhUaTZ4TERuc0M4YTFMTGRiek9tNFVHSkd5QVdMcnR1VHJEZzFrY3JFbmo0NmpIUDZ3Q0dsRHdNZ2ZfeHFtMlNkUy1wakdwcGk1aE1HY0hRb3N5S2VfQXlRbm92amppOC1NUVhnbEw0?oc=5",
+      "searchQuery": "中国经济面面观｜赛事经济下一程 h.xinhuaxmt.com",
+      "id": "wk48-industry-004"
     },
     {
       "category": "sports-events",
       "region": "global",
       "language": "en",
       "source": "The New York Times",
-      "sourceKind": "media",
-      "titleOriginal": "Emma Hayes expects USWNT stars on double-duty to be ready for World Cup qualifier - The Athletic",
-      "titleZh": "Emma Hayes expects USWNT stars on double-duty to be ready for World Cup qualifier",
-      "summaryZh": "The New York Times 报道，适合跟踪赛事运营、票务机制与城市联动节点；当前信号更偏向票务、公平性、主办城市与赛事商业化，可优先关注 世界杯、票务、赛事运营。",
-      "publishedAt": "2026-11-22T10:36:46.000Z",
+      "sourceKind": "institution",
+      "titleOriginal": "The 2031 Women’s World Cup is officially coming to America. Here’s what we do and don’t know - The Athletic",
+      "titleZh": "The 2031 Women’s World Cup is officially coming to America. Here’s what we do and don’t know",
+      "summaryZh": "The New York Times 报道，适合跟踪赛事运营、票务机制与城市联动节点；当前信号更偏向票务、公平性、主办城市与赛事商业化，可优先关注 世界杯、票务、女性体育。",
+      "publishedAt": "2026-11-23T23:06:15.000Z",
       "tags": [
         "世界杯",
         "票务",
-        "赛事运营"
+        "女性体育"
       ],
       "priority": 1,
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkRiamlNa0Q0Q2VoVFk4azFybjZkdHB4QmEtTWlLY2NqaWdDdW1Sd1NTek5meGhSNU9lSS1qT0JPcjdXMGJoR2Y0YzhVYk40cXJxUnZrZk5HQ2RNUDBVcWloVnVZQmFOMDlGeHRJaE5DZUxHTVRpZjZCbEZ4U3MzZ0o0S0thOC16QkhuTzdKZ3E?oc=5",
-      "searchQuery": "Emma Hayes expects USWNT stars on double-duty to be ready for World Cup qualifier - The Athletic The New York Times",
-      "id": "wk47-events-002"
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWHAzZ1Q3QS1DamxhY3QtdjZMcG84TkwtNVhFc3dFTHZIS2N5Q0VWMkhjNlZCVDRvT1RwQkw0V3RHcU5oeDNoNTNBbkh0azBrWHlvajJqNmUtXzluc1VyOTlTOFV3XzE5SHVncmpsWFRzNjV5V3FQcGZYd0h2SVBPSUVoSHdIWHZwREhJdU9zdkk?oc=5",
+      "searchQuery": "The 2031 Women’s World Cup is officially coming to America. Here’s what we do and don’t know - The Athletic The New York Times",
+      "id": "wk48-events-001"
     },
     {
       "category": "sports-events",
       "region": "global",
       "language": "en",
-      "source": "CNBC",
+      "source": "ESPN",
       "sourceKind": "media",
-      "titleOriginal": "Netflix, Amazon, Fox to bid for 2030 men's World Cup rights; Disney out",
-      "titleZh": "CNBC：票务 / 公平性 / 主办城市与赛事商业化",
-      "summaryZh": "CNBC 报道，适合跟踪赛事运营、票务机制与城市联动节点；当前信号更偏向票务、公平性、主办城市与赛事商业化，可优先关注 世界杯、票务、赛事运营。",
-      "publishedAt": "2026-11-19T18:30:51.000Z",
-      "tags": [
-        "世界杯",
-        "票务",
-        "赛事运营"
-      ],
-      "priority": 1,
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1NKRzBoR3ZXbnRFOFZ2QnI3aUFBMy15QnludHNqYlVXVHdVcFFFWXhOWmQtTGJ4QVBRQlhpVjNSemJfaHZJRnM4U0JnR0V0TWc5VkpWUVRHYjE2WG5NR3VMRnJDazU2Qk0wNG9pcTJNbURhRDYwTDRDSURyVUZJM3pPSmVzODRSOHdpUTA2cWlJMGdKQXB6czFTbjZMMF93VU000gGoAUFVX3lxTE02UVJuZkU4c3NYMFNUUGxITHRQUGlLU2plV0dDMFg3WVB6cGRjTDJUdHZOOVN3MTdsLWxIenFKUHlDejZHOG4ya3RERGt3SXpnb0hXUzdNbFBNXzhvZHN4UWt1d3dWcjljdGVvZlZBbXRjWDJaSk1maHhmR0RmVThaSENESC10TTNFUnR6S2FsQkY2bVprOEU3ejlWRTJjSURxa3hyTVA5RA?oc=5",
-      "searchQuery": "Netflix, Amazon, Fox to bid for 2030 men's World Cup rights; Disney out CNBC",
-      "id": "wk47-events-003"
-    },
-    {
-      "category": "sports-events",
-      "region": "global",
-      "language": "en",
-      "source": "Netflix",
-      "sourceKind": "media",
-      "titleOriginal": "The FIFA Women’s World Cup 2027 Draw Sets the Stage for Brazil",
-      "titleZh": "Netflix：票务 / 公平性 / 主办城市与赛事商业化",
-      "summaryZh": "Netflix 报道，适合跟踪赛事运营、票务机制与城市联动节点；当前信号更偏向票务、公平性、主办城市与赛事商业化，可优先关注 世界杯、票务、女性体育。",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "titleOriginal": "Women's World Cup returning to U.S. shows how the game has grown since 1999",
+      "titleZh": "ESPN：票务 / 公平性 / 主办城市与赛事商业化",
+      "summaryZh": "ESPN 报道，适合跟踪赛事运营、票务机制与城市联动节点；当前信号更偏向票务、公平性、主办城市与赛事商业化，可优先关注 世界杯、票务、女性体育。",
+      "publishedAt": "2026-11-23T20:33:00.000Z",
       "tags": [
         "世界杯",
         "票务",
@@ -256,9 +214,93 @@ window.__WEEKLY_BRIEF_DATA__ = {
       ],
       "priority": 1,
       "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDhWa2xEc0R5UExSaVZxYWh1M2F0RkFQdklZajIzVHF1WGtFT005SnF5Y2lIc19CMkFiY2ZZUlVwa3JSRzBPSzB0blJpVWVMSUszTC1USTJYa3AwVjE3bDFiQW1HdVR4akwzTEZRWXMxWFdjYWZCSXlLRUkyTWNnYWprdjRsX1dYWEJfNjJnRFdINzQ?oc=5",
-      "searchQuery": "The FIFA Women’s World Cup 2027 Draw Sets the Stage for Brazil Netflix",
-      "id": "wk47-events-004"
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSlNzZXJaNUhmczBiR0o4UVZONmJLdHJCdEtua292MFQ2M2xHOFpXVWcwRWR2VlRDX3ZyYlBlczJaN0hjWnlxakRFM2l6YkhvbmItQTV4U0tOLTItOVh1NDBxUFU5Vm0zMS1IU01pcXRiemtpMjExTWNvUDlDTjhtNmkydw?oc=5",
+      "searchQuery": "Women's World Cup returning to U.S. shows how the game has grown since 1999 ESPN",
+      "id": "wk48-events-002"
+    },
+    {
+      "category": "sports-events",
+      "region": "global",
+      "language": "en",
+      "source": "CBS News",
+      "sourceKind": "media",
+      "titleOriginal": "U.S. will host the 2031 Women's World Cup, FIFA announces",
+      "titleZh": "CBS News：票务 / 公平性 / 主办城市与赛事商业化",
+      "summaryZh": "CBS News 报道，适合跟踪赛事运营、票务机制与城市联动节点；当前信号更偏向票务、公平性、主办城市与赛事商业化，可优先关注 世界杯、票务、女性体育。",
+      "publishedAt": "2026-11-23T16:59:31.000Z",
+      "tags": [
+        "世界杯",
+        "票务",
+        "女性体育"
+      ],
+      "priority": 1,
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVVTRk9yMmM4UG1TTjFFTEZuN3VvWlNHMmhzOVZsRGV2VE4zMEh3WHBsQmR6MnczV1pqWTdhYWJGSW5SMXdFX1A3TFJqOHN4OWktNzFnNW1oNWJoenJDbXRoSWhTcGdBRW9LV3kzSDlVZ0dWU3BKTUxsb09XTTdxRXB3?oc=5",
+      "searchQuery": "U.S. will host the 2031 Women's World Cup, FIFA announces CBS News",
+      "id": "wk48-events-003"
+    },
+    {
+      "category": "sports-events",
+      "region": "global",
+      "language": "en",
+      "source": "US Soccer",
+      "sourceKind": "media",
+      "titleOriginal": "United States, Mexico, Costa Rica and Jamaica Awarded FIFA Women’s World Cup 2031™",
+      "titleZh": "US Soccer：票务 / 公平性 / 主办城市与赛事商业化",
+      "summaryZh": "US Soccer 报道，适合跟踪赛事运营、票务机制与城市联动节点；当前信号更偏向票务、公平性、主办城市与赛事商业化，可优先关注 世界杯、票务、女性体育。",
+      "publishedAt": "2026-11-23T15:24:57.000Z",
+      "tags": [
+        "世界杯",
+        "票务",
+        "女性体育"
+      ],
+      "priority": 1,
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVpHZko1VXhhQVVTcmN4b3dnR1Y0RmU1RmM0ckRQcG1jRlZVUHE3RExmSzhGaGZNOVBWWllqS1pEeVRuUkdvcXdrQUdGR3dCVnFBT3Jvd0lfdWF4SFJBYlhQbjZaLVVsVWplWGNlcExHMDJyaEc3Tl95cGhtQjd6TWhmanFvb2JCR3hzWHlsQ0NUOVZVVlV0WEZNZDRiNlNYNjljVVMxQlhxYnhmQWtnWkRBUWc5akdMNXVES0Jkaw?oc=5",
+      "searchQuery": "United States, Mexico, Costa Rica and Jamaica Awarded FIFA Women’s World Cup 2031™ US Soccer",
+      "id": "wk48-events-004"
+    },
+    {
+      "category": "fitness-market",
+      "region": "north-america",
+      "language": "en",
+      "source": "Outside Magazine",
+      "sourceKind": "brand",
+      "titleOriginal": "Big Tech Is Ready to Exploit Garmin’s Clunky Software Problem",
+      "titleZh": "Outside Magazine：商用器材 / 品牌扩张与健身消费",
+      "summaryZh": "Outside Magazine 报道，适合跟踪健身消费、设备渠道和健康管理趋势；当前信号更偏向商用器材、品牌扩张与健身消费，可优先关注 体育科技、消费、商用健身。",
+      "publishedAt": "2026-11-27T13:03:20.000Z",
+      "tags": [
+        "体育科技",
+        "消费",
+        "商用健身"
+      ],
+      "priority": 1,
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLVFFYzFjWFBmZi1WR2ZmSVhrQ21fUUp6LWlhakRfbVNJWDF5QW55RHRKWXFGODh6TjZld0dHRGVOR0czVU5CSTBONXhONzJUZkpiVnhyRHZwazVVRV9GbzVCemd1bldLbmlJVFo1TUtOQmFlSTF3YkdCQ09iczlnc1lRZXB1R1V2?oc=5",
+      "searchQuery": "Big Tech Is Ready to Exploit Garmin’s Clunky Software Problem Outside Magazine",
+      "id": "wk48-fitness-001"
+    },
+    {
+      "category": "fitness-market",
+      "region": "north-america",
+      "language": "en",
+      "source": "Men's Health",
+      "sourceKind": "media",
+      "titleOriginal": "Only a Handful of Creatine Supplements Are Worth Your Money. Which One Are You Taking?",
+      "titleZh": "Men's Health：商用器材 / 品牌扩张与健身消费",
+      "summaryZh": "Men's Health 报道，适合跟踪健身消费、设备渠道和健康管理趋势；当前信号更偏向商用器材、品牌扩张与健身消费，可优先关注 消费、商用健身、设备。",
+      "publishedAt": "2026-11-24T21:05:00.000Z",
+      "tags": [
+        "消费",
+        "商用健身",
+        "设备"
+      ],
+      "priority": 1,
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TzBmN0tfVXFnM1dJbDljemlfOW9XdUZEREQ1UGVfVm9jUFVlMllPaFZtaTFQdFdwbzJhcUZXRjNyMnEyTVpnZFFaMmJBOVZ4TWZkamdxeExUQldkY2s3Mm9hQzFST29jQzg0STRUYk9sMDF6RktZVEhRSkdTUQ?oc=5",
+      "searchQuery": "Only a Handful of Creatine Supplements Are Worth Your Money. Which One Are You Taking? Men's Health",
+      "id": "wk48-fitness-002"
     },
     {
       "category": "fitness-market",
@@ -266,10 +308,10 @@ window.__WEEKLY_BRIEF_DATA__ = {
       "language": "es",
       "source": "GYM FACTORY Revista",
       "sourceKind": "media",
-      "titleOriginal": "Un estudio analiza cómo la publicidad exterior mejora la visibilidad de los gimnasios",
+      "titleOriginal": "El fitness inclusivo representa un mercado de 24.000 millones de dólares anuales en Estados Unidos, según un studio de Pulse Fitness",
       "titleZh": "GYM FACTORY Revista：拉美精品工作室与智能健身",
       "summaryZh": "GYM FACTORY Revista 报道，适合跟踪健身消费、设备渠道和健康管理趋势；当前信号更偏向拉美精品工作室与智能健身，可优先关注 商用健身、精品工作室、供应链。",
-      "publishedAt": "2026-11-23T05:04:35.000Z",
+      "publishedAt": "2026-11-24T05:00:49.000Z",
       "tags": [
         "商用健身",
         "精品工作室",
@@ -277,62 +319,20 @@ window.__WEEKLY_BRIEF_DATA__ = {
       ],
       "priority": 1,
       "featured": true,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTzhpYjFVUF9heWk2bGRaS3FYaEpyT2tlVnFCMHJFWWprU0c3VFNSOFJhaV9CeHJlN0Vxd0twck92cjY5NEVtSGo1QzdfRGVnYXQ4c2lDeDBlRGRtQnU2SXhsbENaaGtNeXdENEZnRi04d3lzbm5qXzdaRmNUd2JIRmFJdFpOamtNSloyaERDYWVhMDBEZXFKTVQyQWxpZjZ0WTRiZlFMNnZaM3I0ME1GZzVOUGxObUZqYV9kTw?oc=5",
-      "searchQuery": "Un estudio analiza cómo la publicidad exterior mejora la visibilidad de los gimnasios GYM FACTORY Revista",
-      "id": "wk47-fitness-001"
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSmhxTnlvVkJEYjBnTjJCWjZqNGhic0NWV1gzUFV0aHFCTDhDWS0xMVpDTTJHOWgyYm9NX0pPelFVanpnckdPcV9xRUVHZHN5UW5nZjlMSmpsQ0FKRnVwbFNmT0pVNXJuU0RWbS1BcXg0MGd2bXlZMkoxXzZUZ0xtRlNhSUxRRmFVSXNkc0Vla2NiV0JqX0RyVGtaeUU3U0JLXzFrWFVoX2FDbmtBNXA0aWNQajlIS25VYTd2TEZVVWpUczRvRHB1UndCUldVTGNBQ2U5dnlSa2NOUEVhTENtNGlsVGtSX3d6a05EVk1yNlJ3aldTSWlQQ2N3?oc=5",
+      "searchQuery": "El fitness inclusivo representa un mercado de 24.000 millones de dólares anuales en Estados Unidos, según un studio de Pulse Fitness GYM FACTORY Revista",
+      "id": "wk48-fitness-003"
     },
     {
       "category": "fitness-market",
       "region": "north-america",
       "language": "en",
-      "source": "Facebook",
-      "sourceKind": "institution",
-      "titleOriginal": "City of Brownsville, TX - Municipal Government. . The Cannery Public Market is bringing fresh food, free fitness classes, and community resources to one location! Through Brownsville Parks & Recreation Department and community partners, residents can enj",
-      "titleZh": "City of Brownsville, TX",
-      "summaryZh": "Facebook 报道，适合跟踪健身消费、设备渠道和健康管理趋势；当前信号更偏向商用器材、品牌扩张与健身消费，可优先关注 消费、商用健身、设备。",
-      "publishedAt": "2026-11-20T17:02:44.000Z",
-      "tags": [
-        "消费",
-        "商用健身",
-        "设备"
-      ],
-      "priority": 1,
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpHS1JVZFlDMzJGTy02OHc2dkl3LWRVa3prR080Yk5mSXZ3cWJDd2IzT2sxQUViY19kd2tuQ3FzMVpGQ3l6cVhCckpiTjBtMndJZlhqakZPUkdzaFYySE82Vk14bmNCSW1mX3pIN2RvdG84N0dVdDJHOUx2NF85M3o3T0NETFF2T0dXeU90NzZFeWlLNnZORFAxVy1UVWQtRWNESFpYUExzcW9TUUE?oc=5",
-      "searchQuery": "City of Brownsville, TX - Municipal Government. . The Cannery Public Market is bringing fresh food, free fitness classes, and community resources to one location! Through Brownsville Parks & Recreation Department and community partners, residents can enj Facebook",
-      "id": "wk47-fitness-002"
-    },
-    {
-      "category": "fitness-market",
-      "region": "north-america",
-      "language": "en",
-      "source": "Club Solutions Magazine",
+      "source": "Yahoo Finance",
       "sourceKind": "media",
-      "titleOriginal": "TRUE Fitness Appoints Adam Guier as VP of Global Sales",
-      "titleZh": "Club Solutions Magazine：商用器材 / 品牌扩张与健身消费",
-      "summaryZh": "Club Solutions Magazine 报道，适合跟踪健身消费、设备渠道和健康管理趋势；当前信号更偏向商用器材、品牌扩张与健身消费，可优先关注 营收、消费、商用健身。",
-      "publishedAt": "2026-11-17T13:49:53.000Z",
-      "tags": [
-        "营收",
-        "消费",
-        "商用健身"
-      ],
-      "priority": 1,
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdDZaOVlaZkk1V2hObHNCd0c2Y05ialF0OUcxZzU1UXEyZ0ZWbm85UHctZHdUY2dLcWNFWll0S1pKWnFsMGJhZFVCSXp0bjlPbVkzcG1DbU15R21Qa3A1Tl9KN3AwMG5NTXBZOXlhemRiX0V5U3ZiWklNSDY2ekt2ZzUwV2xzSldzaHhEaWlYQ1FsWU1ySzJYZjVTVkVFZw?oc=5",
-      "searchQuery": "TRUE Fitness Appoints Adam Guier as VP of Global Sales Club Solutions Magazine",
-      "id": "wk47-fitness-003"
-    },
-    {
-      "category": "fitness-market",
-      "region": "north-america",
-      "language": "en",
-      "source": "IndexBox",
-      "sourceKind": "media",
-      "titleOriginal": "Elliptical Machine Market To 2035: Connected Fitness Demand Supports 4.2% CAGR - News and Statistics",
-      "titleZh": "Elliptical Machine Market To 2035: Connected Fitness Demand Supports 4.2% CAGR",
-      "summaryZh": "IndexBox 报道，适合跟踪健身消费、设备渠道和健康管理趋势；当前信号更偏向商用器材、品牌扩张与健身消费，可优先关注 消费、商用健身、设备。",
-      "publishedAt": "2026-11-21T11:26:05.000Z",
+      "titleOriginal": "Orkla sells sports-nutrition business to simplify structure",
+      "titleZh": "Yahoo Finance：商用器材 / 品牌扩张与健身消费",
+      "summaryZh": "Yahoo Finance 报道，适合跟踪健身消费、设备渠道和健康管理趋势；当前信号更偏向商用器材、品牌扩张与健身消费，可优先关注 消费、商用健身、设备。",
+      "publishedAt": "2026-11-27T13:36:24.000Z",
       "tags": [
         "消费",
         "商用健身",
@@ -340,93 +340,93 @@ window.__WEEKLY_BRIEF_DATA__ = {
       ],
       "priority": 2,
       "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVHpjUnFXcWpVTEZWTlFNRllNc0VXLUxjako4c0hvbWgtSzBPQTJCZ1RDTmttdWwyV3RLVE9LeVFDaHB3Ym9mTWNIQkFMWEF5ekhabDYzQmxubWltX0dzamRSTklpdkNwVHotNW9IMFFrOV9sZDExRkFtQXFvdTdEVlZTRWdtRDdpZjhiVm54VWhnOU9oc1JPZXdDazdfTkMyMnB5RmhWa216X1NOamQ2YVhRVTV1SVJ0aWc?oc=5",
-      "searchQuery": "Elliptical Machine Market To 2035: Connected Fitness Demand Supports 4.2% CAGR - News and Statistics IndexBox",
-      "id": "wk47-fitness-004"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDhjUWw5OHZpR0ZsRThhb1lIdVRnaTQ2d1JqcGd1R1FTYUVJdHNEcXJobDVXTkxBUHBSakM1MEdVZm1QOFI0c2VtcE82TFB1MnAtaU5XUWVUZE1yajg4Q2o0a2lqeXVDMW5tRnNSRzJsVmVTV1VDNWlFcnczLXNNdjF2WkRQR3BCYWdzdnB4NVZYUVBjY3dyUktIcndvYTlpRUNndA?oc=5",
+      "searchQuery": "Orkla sells sports-nutrition business to simplify structure Yahoo Finance",
+      "id": "wk48-fitness-004"
     },
     {
       "category": "brand-dynamics",
-      "region": "global",
+      "region": "asia-pacific",
       "language": "en",
-      "source": "Reuters",
+      "source": "联合早报",
       "sourceKind": "brand",
-      "titleOriginal": "Nike tries to reassure investors with 2029 sales growth target, but shares slump",
-      "titleZh": "Reuters：签名鞋 / 明星合作与新品发布",
-      "summaryZh": "Reuters 报道，适合跟踪品牌新品、供应链与区域扩张动作；当前信号更偏向签名鞋、明星合作与新品发布，可优先关注 Nike、营收、新品发布。",
-      "publishedAt": "2026-11-17T20:42:50.000Z",
+      "titleOriginal": "Lululemon founder sparks Thai boycott calls after suggesting men marry Thai women",
+      "titleZh": "联合早报：品牌供应链与工厂布局",
+      "summaryZh": "联合早报 报道，适合跟踪品牌新品、供应链与区域扩张动作；当前信号更偏向品牌供应链与工厂布局，可优先关注 供应链、女性体育、品牌动作。",
+      "publishedAt": "2026-11-30T07:43:43.000Z",
       "tags": [
-        "Nike",
-        "营收",
-        "新品发布"
-      ],
-      "priority": 1,
-      "featured": true,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSDN1UWpRMlJnYTJMY1gxQ0RGMUNfUU1rS0xrVzhXZUtGdmpRSXREcTNJNzBGVnpldktmRUU3aC1QN3EydHNhMVV4bFVPRTRlNWdFWmkyRjVlVVRaWFJxdEdPVFktTEN0dGhhcDJQRkFPQXRXMjFDNjFzbnZrODJncmZVb3BjdHJNTlA4NkM3S1J4NFU4UW1vS2NPdnRRb3BjM21rYlBWMGE0UFhyUzVJMTJtLTdBdw?oc=5",
-      "searchQuery": "Nike tries to reassure investors with 2029 sales growth target, but shares slump Reuters",
-      "id": "wk47-brand-001"
-    },
-    {
-      "category": "brand-dynamics",
-      "region": "global",
-      "language": "en",
-      "source": "Hypebeast",
-      "sourceKind": "brand",
-      "titleOriginal": "BEAMS and adidas Unveil a Collaborative Loafer and Apparel Pack for Retailer's 50th Anniversary",
-      "titleZh": "Hypebeast：鞋服设计 / 营销与法务动态",
-      "summaryZh": "Hypebeast 报道，适合跟踪品牌新品、供应链与区域扩张动作；当前信号更偏向鞋服设计、营销与法务动态，可优先关注 Adidas、消费、法务。",
-      "publishedAt": "2026-11-17T04:14:53.000Z",
-      "tags": [
-        "Adidas",
-        "消费",
-        "法务"
+        "供应链",
+        "女性体育",
+        "品牌动作"
       ],
       "priority": 2,
       "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdUk2Ry1rMnhDWUZiVjVMZ2xLWElVNThfOWlhdjNZRXFkalNKN05kSjVmT2VBN205YVVxcjlWT2RnanFSbVdqNFJqbWcyaXdCbVM1M3lyUjhZdjRUMFQ5elhJUGtqWl8ydVBEVFVCdVdaSmhTTG5UNFd0eGRRcllOaV9FRkQ2cGxXRG1kcHNsUVQ5SjFhWm1oZXpvSXRwSmlYa2dtVHZmWDNtQQ?oc=5",
-      "searchQuery": "BEAMS and adidas Unveil a Collaborative Loafer and Apparel Pack for Retailer's 50th Anniversary Hypebeast",
-      "id": "wk47-brand-002"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcGRoUFVVM0pXMGx0Qm53dDVtNVgwT2Y1U3lVVlhjZmV3ZF92YW90eFFNMTl3MDZpMDVlc3N6R1dKc0lkUDFiTDJCYVgyaXU4NzFDZk9vV0NINVdqZVhUbjZ0X2ZwNHlIMHVEZlcwM19wS2R1ZWNfWWZwM05VWE5oODJ4RUFsMmtlRUl1V1M5ci1lV0ZpVFAtYVQya3pweER1MVN6eTdES2xNck1qSHpKbzkwM21lak1QdmxZT0J3?oc=5",
+      "searchQuery": "Lululemon founder sparks Thai boycott calls after suggesting men marry Thai women 联合早报",
+      "id": "wk48-brand-001"
     },
     {
       "category": "brand-dynamics",
       "region": "global",
       "language": "en",
-      "source": "AP News",
+      "source": "Highsnobiety",
       "sourceKind": "brand",
-      "titleOriginal": "Germany men’s soccer team wears home brand Adidas one last time before Nike takes over",
-      "titleZh": "AP News：鞋服设计 / 营销与法务动态",
-      "summaryZh": "AP News 报道，适合跟踪品牌新品、供应链与区域扩张动作；当前信号更偏向鞋服设计、营销与法务动态，可优先关注 Nike、Adidas、法务。",
-      "publishedAt": "2026-11-16T21:23:07.000Z",
+      "titleOriginal": "adidas’ Military Sneaker Was Already Good. Now, It’s Flat-out Perfect",
+      "titleZh": "Highsnobiety：鞋服设计 / 营销与法务动态",
+      "summaryZh": "Highsnobiety 报道，适合跟踪品牌新品、供应链与区域扩张动作；当前信号更偏向鞋服设计、营销与法务动态，可优先关注 Adidas、法务、品牌动作。",
+      "publishedAt": "2026-11-29T18:51:49.000Z",
       "tags": [
-        "Nike",
         "Adidas",
-        "法务"
+        "法务",
+        "品牌动作"
       ],
       "priority": 2,
       "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSXBMbWpOdGJBUWpodkZkN21ETUxpM1VJOTZ0dWdwNjZLTHFHdXhWUDJMeEhBUjFRb3d2bGlKZ0c5OG42QUlkUF9MaFVtUXVEVlIzSS1hSURvZHdCVUFvN2JpY1JuNndDMzd5Z19IR1VGS3M1SHVWTlNnYmNFUWMtbjdyaFc2UQ?oc=5",
-      "searchQuery": "Germany men’s soccer team wears home brand Adidas one last time before Nike takes over AP News",
-      "id": "wk47-brand-003"
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EWHRCejdaZHdiTENXM0l6bzVpNGdBTVFzVFZ0cEhBc1YyWkhGZ1R5TWNXb3ZCMkpJRWd2TEpzSFJEZ2txMXNHOWZ0eE9TQTVUUm9vZ19sT1p5XzE4UTR0UzVyWQ?oc=5",
+      "searchQuery": "adidas’ Military Sneaker Was Already Good. Now, It’s Flat-out Perfect Highsnobiety",
+      "id": "wk48-brand-002"
     },
     {
       "category": "brand-dynamics",
       "region": "global",
       "language": "en",
-      "source": "Reuters",
+      "source": "Yahoo! Finance Canada",
       "sourceKind": "brand",
-      "titleOriginal": "Nike replaces Adidas as UEFA men's club competitions ball supplier from 2027-31",
-      "titleZh": "Reuters：鞋服设计 / 营销与法务动态",
-      "summaryZh": "Reuters 报道，适合跟踪品牌新品、供应链与区域扩张动作；当前信号更偏向鞋服设计、营销与法务动态，可优先关注 Nike、Adidas、法务。",
-      "publishedAt": "2026-11-16T12:21:44.000Z",
+      "titleOriginal": "adidas AG (ADDYY) Stock Price, News, Quote & History",
+      "titleZh": "Yahoo! Finance Canada：鞋服设计 / 营销与法务动态",
+      "summaryZh": "Yahoo! Finance Canada 报道，适合跟踪品牌新品、供应链与区域扩张动作；当前信号更偏向鞋服设计、营销与法务动态，可优先关注 Adidas、法务、品牌动作。",
+      "publishedAt": "2026-11-28T05:23:27.000Z",
       "tags": [
-        "Nike",
         "Adidas",
-        "法务"
+        "法务",
+        "品牌动作"
       ],
       "priority": 2,
       "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVQtT1RJTUFJbjV3Vzc4VExXYi1kQ0s5NkxERVlhU3cwRS1RZjFNOEpJUVFSZHZmOEwxNzRYZFRDeFhLQ2J0ek9XelVFWVFmRGxUcGRjZVpLSnFUODRsRnFBN0dZTjViU1hORkIzODVGdmQzVlRDT1lCc0Y5WWxRS3dHRjN2cEJnMy1WYkhJeWNYUE1YVmJBNEt6NEZsRVlYbTAyY2w1WVVJWHUyM013WE8zamxSY25DODhaaw?oc=5",
-      "searchQuery": "Nike replaces Adidas as UEFA men's club competitions ball supplier from 2027-31 Reuters",
-      "id": "wk47-brand-004"
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5NU52MWcwbDlFNXg3ZHVEVWNJejhab2hlS2lkdUN4aVJtR2pOMGx0MFo1T0l1R0xyZkdSNk9aOVF2dlRUem41V3BRMEtuanhLN0Vv?oc=5",
+      "searchQuery": "adidas AG (ADDYY) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "id": "wk48-brand-003"
+    },
+    {
+      "category": "brand-dynamics",
+      "region": "asia-pacific",
+      "language": "en",
+      "source": "CNBC",
+      "sourceKind": "media",
+      "titleOriginal": "Fast cars, big money: Why sportswear races into Formula 1 as sponsorship spending soars 75%",
+      "titleZh": "CNBC：品牌供应链与工厂布局",
+      "summaryZh": "CNBC 报道，适合跟踪品牌新品、供应链与区域扩张动作；当前信号更偏向品牌供应链与工厂布局，可优先关注 赞助、供应链、品牌动作。",
+      "publishedAt": "2026-11-27T05:38:24.000Z",
+      "tags": [
+        "赞助",
+        "供应链",
+        "品牌动作"
+      ],
+      "priority": 2,
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSmVuSXUteklnbWw0WTcyM0tYSzF5blVPMktHWW1GLVcyT1pwdnctV3Rta21xUGZYTkc1WG03Q3BrOHdyaVE4d3FOeGFvM19pQkFuVEN5MXR5Z3lmR0RzVGwxMnAzeEltUm94aVNZMmVEcnhreEswVG9ZNmtVRi1vb3E4eHpOV09JVFl0RnZQYk9WYy1MR1RhWtIBngFBVV95cUxPLUdHNy1kcGZRbXpYUUFUZTZyaEFYZW9IYUluMVVHY2w2bFhXc0tRS1U5VWQzVzBRLVBLLXpnSGJVOWt1S3B0NEROcm9yYW9oYlpXemtoX2hWUUFJMWU2OF9xMHdXLXJoWnhpbWU1YWQwa3ItOV9FSDlQTFNFd3cwR0x3RjIwM09Eb3hEY2t4eDkzSVlVRVdtSHJEUVFSUQ?oc=5",
+      "searchQuery": "Fast cars, big money: Why sportswear races into Formula 1 as sponsorship spending soars 75% CNBC",
+      "id": "wk48-brand-004"
     }
   ]
 };
